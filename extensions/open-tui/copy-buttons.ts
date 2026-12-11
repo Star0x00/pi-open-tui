@@ -275,7 +275,7 @@ export function installCopyButtons(options: {
 	const refresh = () => {
 		press = undefined;
 		const tui = options.getTui();
-		tui?.invalidate();
+		tui?.invalidate?.();
 		tui?.requestRender();
 	};
 	if (markdownProto[PATCH_KEY]) return { cleanup: () => {}, refresh };
